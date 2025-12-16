@@ -1,0 +1,114 @@
+[
+  {
+    "id": "f2946106-a701-4568-9b50-7584ac2530ba",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "user",
+    "content": "hey",
+    "tool_invocations": null,
+    "created_at": 1765821561245
+  },
+  {
+    "id": "fdc6f505-df4f-4c41-9b0d-6e11f62a76a9",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "assistant",
+    "content": "Hello! How can I help you today? I can assist you with math calculations or getting weather information for any city. What would you like to know?",
+    "tool_invocations": null,
+    "created_at": 1765821564101
+  },
+  {
+    "id": "b9ce6213-a9c8-4cce-a8b0-73d5790cb228",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "user",
+    "content": "nyc weather now",
+    "tool_invocations": null,
+    "created_at": 1765821568057
+  },
+  {
+    "id": "103b49d2-e336-41aa-8aab-9e8b6e128545",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "assistant",
+    "content": "The current weather in NYC is:\n- **Temperature**: 78°F\n- **Condition**: Sunny\n- **Humidity**: 50%\n\nIt's a beautiful sunny day in New York City!",
+    "tool_invocations": null,
+    "created_at": 1765821573569
+  },
+  {
+    "id": "9793f977-4b18-4207-9c1e-2c227727da76",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "user",
+    "content": "so its like cloudy?",
+    "tool_invocations": null,
+    "created_at": 1765821580922
+  },
+  {
+    "id": "0ec91382-6337-4a0d-bdd9-4cfc92f3390b",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "assistant",
+    "content": "No, actually it's sunny in NYC right now, not cloudy. The current conditions show it's sunny with a temperature of 78°F. It's quite a nice, clear day there!",
+    "tool_invocations": null,
+    "created_at": 1765821584321
+  },
+  {
+    "id": "532d418e-cda5-48cc-bb4e-6ef06eab8f94",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "user",
+    "content": "12 -3",
+    "tool_invocations": null,
+    "created_at": 1765821591032
+  },
+  {
+    "id": "61c5ca8d-4993-415b-bd88-d8ee00c5f8c2",
+    "chat_id": "c7906ecf-6e43-400b-8c79-62f168e6e93f",
+    "role": "assistant",
+    "content": "12 - 3 = 9",
+    "tool_invocations": null,
+    "created_at": 1765821596241
+  },
+  {
+    "id": "f65ce760-a6a0-428d-b384-8667286ac0db",
+    "chat_id": "1e43d287-8e6b-4bb3-ab81-c5139763393f",
+    "role": "user",
+    "content": "another thing",
+    "tool_invocations": null,
+    "created_at": 1765821610355
+  },
+  {
+    "id": "62306119-5a6b-4994-ba59-fbcbad6c91c9",
+    "chat_id": "1e43d287-8e6b-4bb3-ab81-c5139763393f",
+    "role": "assistant",
+    "content": "I'm here to help! Could you please let me know what specific thing you'd like assistance with? I can help you with:\n\n- Math calculations\n- Weather information for any city\n- General questions or other topics\n\nWhat would you like to know or do?",
+    "tool_invocations": null,
+    "created_at": 1765821613857
+  },
+  {
+    "id": "5137bc32-e8fb-43ea-9824-314ecc1d9491",
+    "chat_id": "a1b5325c-f6e4-4b9b-b53f-840156dd88c4",
+    "role": "user",
+    "content": "hi ineed help",
+    "tool_invocations": null,
+    "created_at": 1765883699461
+  },
+  {
+    "id": "8864a278-fbde-4576-b086-dc24553f6239",
+    "chat_id": "a1b5325c-f6e4-4b9b-b53f-840156dd88c4",
+    "role": "assistant",
+    "content": "Hello! I'm here to help you. I have access to tools for:\n\n- **Math calculations** - I can help you solve mathematical problems\n- **Weather information** - I can get current weather for any city\n\nWhat would you like help with today?",
+    "tool_invocations": null,
+    "created_at": 1765883702349
+  },
+  {
+    "id": "9147934d-614e-4862-9a09-efde26f71e56",
+    "chat_id": "a1b5325c-f6e4-4b9b-b53f-840156dd88c4",
+    "role": "user",
+    "content": "what is the weather in sfo",
+    "tool_invocations": null,
+    "created_at": 1765883711468
+  },
+  {
+    "id": "840945d9-d4e2-44a9-8ac5-f8e8aca4d380",
+    "chat_id": "a1b5325c-f6e4-4b9b-b53f-840156dd88c4",
+    "role": "assistant",
+    "content": "The current weather in San Francisco (SFO) is:\n- **Temperature:** 58°F\n- **Condition:** Foggy\n- **Humidity:** 70%\n\nClassic San Francisco weather with the fog! Is there anything else you'd like to know?",
+    "tool_invocations": null,
+    "created_at": 1765883716610
+  }
+]
