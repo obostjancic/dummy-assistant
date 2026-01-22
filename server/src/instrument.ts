@@ -19,6 +19,7 @@ Sentry.init({
   dsn: "https://633d76dfe0e68392e4880023a85f1369@o4509089275772928.ingest.de.sentry.io/4510539849334864",
   tracesSampleRate: 1.0,
   integrations: [
+    Sentry.onUnhandledRejectionIntegration(),
     Sentry.vercelAIIntegration({
       recordInputs: true,
       recordOutputs: true,
